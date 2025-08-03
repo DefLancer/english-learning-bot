@@ -1,0 +1,14 @@
+СОЗДАЙТЕ ФАЙЛ .env В ЭТОЙ ПАПКЕ СО СЛЕДУЮЩИМ СОДЕРЖИМЫМ:
+
+# Telegram Bot Token (получи у @BotFather)
+BOT_TOKEN=8347225288:AAGisFbR6-vaqU8J6O7mHKkE9MR1b2SL-kM
+
+# OpenAI API Key (получи на https://platform.openai.com/)
+OPENAI_API_KEY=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
+
+ИНСТРУКЦИИ:
+1. Создайте новый текстовый файл в этой папке
+2. Назовите его точно ".env" (с точкой в начале)
+3. Скопируйте содержимое выше в файл
+4. Сохраните файл
+5. Запустите бота командой: python bot.py 

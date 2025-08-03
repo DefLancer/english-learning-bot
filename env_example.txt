@@ -1,0 +1,16 @@
+# Скопируйте этот файл в .env и заполните своими данными
+
+# Telegram Bot Token
+BOT_TOKEN=8347225288:AAGisFbR6-vaqU8J6O7mHKkE9MR1b2SL-kM
+
+# OpenAI API Key
+OPENAI_API_KEY=sk-proj-fRsWPnxmaWpLKJHko85F0KyeUfGMySoPDXL437oTNUQU7Q24edKhZ_rZ92PbyDx9Q7nm-J-bSOT3BlbkFJW4ghQIshQ14MHMcqthJ_m1hsoG2G1PaDvZK_U4mPGDFwOegBj4dHl-ytoOjiH4-MX1ReWKZMA
+
+# Database path (для хостинга)
+DATABASE_PATH=english_bot.db
+
+# Настройки голоса
+VOICE_OPTIONS={'male': 'en-us', 'female': 'en-gb', 'australian': 'en-au', 'indian': 'en-in'}
+
+# Уровни сложности
+DIFFICULTY_LEVELS=['Beginner', 'Elementary', 'Intermediate', 'Upper-Intermediate', 'Advanced'] 
